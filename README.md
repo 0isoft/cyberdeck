@@ -4,7 +4,7 @@ Portable pentesting workstation with integrated RF modules.
 
 
 ## Quick Links
-- [Component Catalog](docs/component-research/compoent-catalog.xlsx)
+- [Component Catalog](docs/catalog_compoents.xlsx)
 
 ## Architecture Overview
 - **Form Factor:** uConsole-inspired handheld
